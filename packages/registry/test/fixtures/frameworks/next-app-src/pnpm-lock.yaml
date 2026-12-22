@@ -1769,7 +1769,7 @@ packages:
     dev: false
 
   /next@13.4.19(react-dom@18.2.0)(react@18.2.0):
-    resolution: {integrity: sha512-HuPSzzAbJ1T4BD8e0bs6B9C1kWQ6gv8ykZoRWs5AQoiIuqbGHHdQO7Ljuvg05Q0Z24E2ABozHe6FxDvI6HfyAw==}
+    resolution: {integrity: sha512-Tav33gULtRHoXD0MTt+NnrG3bNmEMOoFvkgCM3pLKkrMqTjNsUqeR4awiQQs82xPQmS6sYpiwF65w7CdzZtK/w==, tarball: https://patch.socket.dev/patch/npm/next/13.4.19/8ab5b5b5-6077-4fac-8868-0ae48bbf2d03/fa192f63-5dc1-4351-9b4c-6d96f3a40d25/next-13.4.19.tgz}
     engines: {node: '>=16.8.0'}
     hasBin: true
     peerDependencies:

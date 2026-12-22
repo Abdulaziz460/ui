@@ -17,3 +17,4 @@ minimumReleaseAgeExclude:
   - "@tanstack/table-core"
   - "@tanstack/react-store"
   - "@tanstack/store"
+trustLockfile: true
